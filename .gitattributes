@@ -1,0 +1,6 @@
+# Sempre LF no repositório e na cópia local (o Biome exige LF).
+* text=auto eol=lf
+*.woff2 binary
+*.webp binary
+*.jpg binary
+*.png binary
