@@ -1,0 +1,23 @@
+node_modules/
+dist/
+*.tsbuildinfo
+
+# segredos e configuração local
+.env
+.env.*
+!.sample.env
+.dev.vars
+
+# wrangler (D1 local, cache)
+.wrangler/
+
+# backups do D1 contêm nomes de convidados
+backups/
+
+# editor / sistema
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,13 @@
+# Configuração do Cloudflare Pages (front em dist/ + functions/ + D1).
+# `name` é o nome do projeto no Pages e define o endereço: presentes-marco.pages.dev (não mudar depois de divulgado).
+name = "presentes-marco"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "site-presentes-marco"
+# Trocar pelo id que o `npx wrangler d1 create site-presentes-marco` mostrar.
+# O D1 local (npm run dev) funciona com este valor provisório.
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
